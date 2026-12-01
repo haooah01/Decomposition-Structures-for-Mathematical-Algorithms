@@ -1,4 +1,4 @@
-# Decomposition-Structures-Mathematic-Algorithms
+# Decomposition Structures for Mathematical Algorithms
 NEURAL NETWORK, FORWARD PROPAGATION, BACKPROPAGATION &amp; GRADIENT DESCENT
 <img width="740" height="848" alt="image" src="https://github.com/user-attachments/assets/9a27fc6b-3228-4296-b4e3-c8f309ac660c" />
 <img width="766" height="816" alt="image" src="https://github.com/user-attachments/assets/e77afad9-a108-4e67-80cf-f98006a9f59a" />
